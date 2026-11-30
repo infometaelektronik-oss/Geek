@@ -1,0 +1,6 @@
+{
+  "name": "JOHF Bridge",
+  "description": "J-JCHF-68S-A-94 (v1.2/1200) donusturucu ve Xiaomi Mi Pad 6 icin tus haritasi, sekmeme egrisi, F5/Ctrl+F5 mod gecisi, cevrimdisi yazilim, ADB yedekleme ve yapay zeka destek uygulamasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

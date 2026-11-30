@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">JOHF Bridge</string>
+    <string name="accessibility_service_label">JOHF Bridge Giriş ve F5 Mod Servisi</string>
+    <string name="accessibility_service_description">J O H F (J-JCHF-68S-A-94) donanım klavye/fare kısayollarını (F5 ve Ctrl+F5 mod geçişi) dinler ve Xiaomi Mi Pad 6 üzerinde dokunmatik eşleme hareketlerini kararlı şekilde uygular.</string>
+    <string name="fgs_channel_name">Floating Bar ve Donanım Köprüsü</string>
+    <string name="fgs_channel_description">Kayan kontrol çubuğu ve donanım mod durumu bildirimi</string>
+    <string name="fgs_notification_title">JOHF Bridge Aktif</string>
+    <string name="fgs_notification_text">J-JCHF-68S-A-94 • F5 ile Oyun / İmleç modu geçişi hazır</string>
+</resources>
